@@ -1,6 +1,6 @@
-# Sign-nize Customer Support System
 
-A professional AI-powered customer support system for Sign-nize, a company specializing in custom sign design and production. This system provides a conversational interface to gather customer requirements and create accurate design mockups.
+
+
 
 ## Features
 
@@ -35,10 +35,7 @@ The system systematically collects:
 
 ## Installation
 
-1. **Clone the repository**
-   ```bash
-   git clone <repository-url>
-   cd ChromaDocBot
+
    ```
 
 2. **Install dependencies**
@@ -120,7 +117,7 @@ The AI follows a structured conversation flow:
 - Modify company information in the system prompt
 
 ### Conversation Flow
-- Edit the `SIGN_NIZE_SYSTEM_PROMPT` in `app.py`
+- Edit the `_SYSTEM_PROMPT` in `app.py`
 - Adjust question sequences and timing
 - Modify response templates and tone
 
@@ -163,9 +160,7 @@ The AI follows a structured conversation flow:
 
 This project is licensed under the MIT License - see the LICENSE file for details.
 
-## Support
 
-For technical support or questions about the Sign-nize customer support system, please contact the development team.
 
 ---
 
